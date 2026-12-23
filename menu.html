@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Explore delicious shawarma, broast chicken, burgers, sides and drinks at Crispy Corner.">
+
+  <meta name="theme-color" content="#111111">
+
+  <title>Our Menu | Crispy Corner</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+
+      <a href="index.html" class="logo">
+        CRISPY<span>CORNER</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="nav-links">
+        ☰
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="active" aria-current="page">Menu</a>
+        <a href="contact.html">About & Contact</a>
+        <a href="#food-menu" class="nav-order">Order Now</a>
+      </div>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- MENU HERO -->
+    <section class="menu-hero">
+      <span class="eyebrow">FRESHLY PREPARED</span>
+      <h1>EXPLORE OUR <span>MENU</span></h1>
+      <p>From delicious shawarmas to crispy chicken, discover your next favourite meal.</p>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section class="menu-section section" id="food-menu">
+
+      <div class="section-heading">
+        <span class="eyebrow">MADE FOR YOUR CRAVINGS</span>
+        <h2>CHOOSE YOUR <span>FAVOURITES</span></h2>
+      </div>
+
+      <!-- CATEGORY FILTERS -->
+      <div class="menu-filters" role="group" aria-label="Filter food by category">
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Items</button>
+        <button type="button" class="filter-btn" data-filter="shawarma" aria-pressed="false">Shawarma</button>
+        <button type="button" class="filter-btn" data-filter="broast" aria-pressed="false">Broast</button>
+        <button type="button" class="filter-btn" data-filter="burger" aria-pressed="false">Burgers</button>
+        <button type="button" class="filter-btn" data-filter="sides" aria-pressed="false">Sides</button>
+        <button type="button" class="filter-btn" data-filter="drinks" aria-pressed="false">Drinks</button>
+      </div>
+
+      <!-- FOOD ITEMS -->
+      <div class="menu-grid">
+
+        <article class="menu-card" data-category="shawarma">
+          <img src="images/shawarma.jpg" alt="Classic Chicken Shawarma" loading="lazy">
+          <div class="menu-card-content">
+            <span class="food-category">SHAWARMA</span>
+            <h3>Classic Chicken Shawarma</h3>
+            <p>Juicy chicken, fresh vegetables and creamy garlic sauce.</p>
+            <div class="menu-card-bottom">
+              <span class="price">₹120</span>
+              <button type="button" class="order-btn" data-item="Classic Chicken Shawarma" data-price="120">Order Now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card bestseller" data-category="shawarma">
+          <img src="images/shawarma.jpg" alt="Special Chicken Shawarma" loading="lazy">
+          <div class="menu-card-content">
+            <span class="food-category">SHAWARMA</span>
+            <h3>Special Chicken Shawarma</h3>
+            <p>Extra chicken with signature sauces and delicious spices.</p>
+            <div class="menu-card-bottom">
+              <span class="price">₹160</span>
+              <button type="button" class="order-btn" data-item="Special Chicken Shawarma" data-price="160">Order Now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card bestseller" data-category="broast">
+          <img src="images/broast.jpg" alt="Chicken Broast" loading="lazy">
+          <div class="menu-card-content">
+            <span class="food-category">BROAST</span>
+            <h3>Chicken Broast</h3>
+            <p>Golden crispy chicken seasoned with delicious spices.</p>
+            <div class="menu-card-bottom">
+              <span class="price">₹250</span>
+              <button type="button" class="order-btn" data-item="Chicken Broast" data-price="250">Order Now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="broast">
+          <img src="images/broast.jpg" alt="Broast Combo Meal" loading="lazy">
+          <div class="menu-card-content">
+            <span class="food-category">BROAST</span>
+            <h3>Broast Combo Meal</h3>
+            <p>Crispy chicken served with fries and a refreshing drink.</p>
+            <div class="menu-card-bottom">
+              <span class="price">₹350</span>
+              <button type="button" class="order-btn" data-item="Broast Combo Meal" data-price="350">Order Now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="burger">
+          <img src="images/burger.jpg" alt="Classic Chicken Burger" loading="lazy">
+          <div class="menu-card-content">
+            <span class="food-category">BURGERS</span>
+            <h3>Classic Chicken Burger</h3>
+            <p>Tender chicken patty with lettuce and creamy sauce.</p>
+            <div class="menu-card-bottom">
+              <span class="price">₹140</span>
+              <button type="button" class="order-btn" data-item="Classic Chicken Burger" data-price="140">Order Now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="burger">
+          <img src="images/burger.jpg" alt="Spicy Chicken Burger" loading="lazy">
+          <div class="menu-card-content">
+            <span class="food-category">BURGERS</span>
+            <h3>Spicy Chicken Burger</h3>
+            <p>Spicy chicken patty with fresh toppings and sauce.</p>
+            <div class="menu-card-bottom">
+              <span class="price">₹170</span>
+              <button type="button" class="order-btn" data-item="Spicy Chicken Burger" data-price="170">Order Now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="sides">
+          <img src="images/fries.jpg" alt="French Fries" loading="lazy">
+          <div class="menu-card-content">
+            <span class="food-category">SIDES</span>
+            <h3>French Fries</h3>
+            <p>Golden crispy fries seasoned to perfection.</p>
+            <div class="menu-card-bottom">
+              <span class="price">₹80</span>
+              <button type="button" class="order-btn" data-item="French Fries" data-price="80">Order Now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="drinks">
+          <img src="images/drink.jpg" alt="Refreshing Soft Drink" loading="lazy">
+          <div class="menu-card-content">
+            <span class="food-category">DRINKS</span>
+            <h3>Soft Drink</h3>
+            <p>Enjoy a refreshing chilled beverage with your meal.</p>
+            <div class="menu-card-bottom">
+              <span class="price">₹40</span>
+              <button type="button" class="order-btn" data-item="Soft Drink" data-price="40">Order Now</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="menu-notice">
+        Demo menu and prices. Final availability and pricing will be confirmed by the restaurant.
+      </p>
+
+    </section>
+    <!-- FLOATING CART BUTTON -->
+<button
+    type="button"
+    class="cart-floating-btn"
+    id="cart-floating-btn"
+    aria-label="Open shopping cart">
+
+    <span aria-hidden="true">🛒</span>
+    <span>View Cart</span>
+    <span class="cart-count" id="cart-count">0</span>
+
+</button>
+
+<!-- PREMIUM SHOPPING CART -->
+<div class="cart-modal" id="cart-modal" hidden>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <section
+    class="cart-box"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cart-title"
+    tabindex="-1">
+
+        <button
+            type="button"
+            class="cart-close"
+            id="cart-close"
+            aria-label="Close shopping cart">
+            &times;
+        </button>
+
+        <div class="cart-header">
+            <span class="eyebrow">YOUR FOOD SELECTION</span>
+            <h2 id="cart-title">YOUR <span>CART</span></h2>
+            <p>Review your delicious selections before ordering.</p>
+        </div>
+
+        <div class="cart-items" id="cart-items"></div>
+
+        <div class="cart-summary">
+            <span>Estimated Total</span>
+            <strong id="cart-total">₹0</strong>
+        </div>
+
+        <button
+            type="button"
+            class="cart-checkout"
+            id="cart-checkout">
+            💬 Place Order on WhatsApp
+        </button>
+
+        <button
+            type="button"
+            class="clear-cart"
+            id="clear-cart">
+            Clear Cart
+        </button>
+
+        <p class="cart-note">
+            The restaurant will confirm availability and final pricing.
+        </p>
+
+    </section>
+
+</div>
+
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+
+      <div>
+        <h3>CRISPY<span>CORNER</span></h3>
+        <p>Fresh flavours. Crispy bites. Delicious moments.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <p>Shawarma</p>
+        <p>Broast Chicken</p>
+        <p>Burgers & More</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="current-year">2026</span> Crispy Corner. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

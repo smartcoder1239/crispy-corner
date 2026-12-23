@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="Crispy Corner serves delicious shawarma, crispy broast chicken, burgers and more. Explore our menu today.">
+
+  <meta name="theme-color" content="#111111">
+
+  <title>Crispy Corner | Fresh, Crispy & Delicious</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+
+      <a href="index.html" class="logo">
+        CRISPY<span>CORNER</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="nav-links">
+        ☰
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">About & Contact</a>
+        <a href="menu.html" class="nav-order">Order Now</a>
+      </div>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+
+      <div class="hero-content">
+
+        <span class="eyebrow">FRESH • HOT • DELICIOUS</span>
+
+        <h1>
+          CRAVING SOMETHING
+          <span>DELICIOUS?</span>
+        </h1>
+
+        <p>
+          From juicy shawarmas to perfectly crispy broast chicken,
+          every bite at Crispy Corner is made to satisfy.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="menu.html" class="btn btn-primary">
+            Explore Menu
+          </a>
+
+          <a href="#popular" class="btn btn-outline">
+            Popular Dishes
+          </a>
+        </div>
+
+      </div>
+
+      <div class="hero-visual">
+        <img
+          src="images/shawarma.jpg"
+          alt="Delicious chicken shawarma served with fresh vegetables"
+          width="560"
+          height="420"
+          fetchpriority="high">
+      </div>
+
+    </section>
+
+    <!-- RESTAURANT HIGHLIGHTS -->
+    <section class="highlights" aria-label="Our highlights">
+
+      <div class="highlight">
+        <span class="highlight-icon" aria-hidden="true">🔥</span>
+        <h3>Freshly Prepared</h3>
+        <p>Delicious food prepared with care.</p>
+      </div>
+
+      <div class="highlight">
+        <span class="highlight-icon" aria-hidden="true">🍗</span>
+        <h3>Great Taste</h3>
+        <p>Enjoy our signature flavours.</p>
+      </div>
+
+      <div class="highlight">
+        <span class="highlight-icon" aria-hidden="true">🌯</span>
+        <h3>Made to Order</h3>
+        <p>Choose your favourite dishes.</p>
+      </div>
+
+    </section>
+
+    <!-- POPULAR ITEMS -->
+    <section class="popular section" id="popular">
+
+      <div class="section-heading">
+        <span class="eyebrow">CUSTOMER FAVOURITES</span>
+        <h2>OUR <span>POPULAR DISHES</span></h2>
+        <p>Explore some of our most-loved flavours.</p>
+      </div>
+
+      <div class="food-grid">
+
+        <article class="food-card">
+          <div class="food-image">
+            <img
+              src="images/shawarma.jpg"
+              alt="Chicken shawarma"
+              width="400"
+              height="280"
+              loading="lazy">
+          </div>
+
+          <div class="food-info">
+            <h3>Chicken Shawarma</h3>
+            <p>Juicy chicken wrapped with fresh vegetables and sauces.</p>
+            <a href="menu.html" class="food-link">View Menu →</a>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-image">
+            <img
+              src="images/broast.jpg"
+              alt="Crispy broast chicken"
+              width="400"
+              height="280"
+              loading="lazy">
+          </div>
+
+          <div class="food-info">
+            <h3>Crispy Chicken Broast</h3>
+            <p>Golden, crunchy chicken packed with flavour.</p>
+            <a href="menu.html" class="food-link">View Menu →</a>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-image">
+            <img
+              src="images/burger.jpg"
+              alt="Chicken burger with fresh toppings"
+              width="400"
+              height="280"
+              loading="lazy">
+          </div>
+
+          <div class="food-info">
+            <h3>Chicken Burger</h3>
+            <p>A delicious burger with tender chicken and fresh toppings.</p>
+            <a href="menu.html" class="food-link">View Menu →</a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="center">
+        <a href="menu.html" class="btn btn-primary">
+          View Full Menu
+        </a>
+      </div>
+
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="cta section">
+
+      <div class="cta-content">
+        <span class="eyebrow">HUNGRY ALREADY?</span>
+        <h2>YOUR NEXT FAVOURITE MEAL AWAITS!</h2>
+        <p>Explore our delicious selection of freshly prepared food.</p>
+
+        <a href="menu.html" class="btn btn-primary">
+          Explore Our Menu
+        </a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="footer-content">
+
+      <div>
+        <h3>CRISPY<span>CORNER</span></h3>
+        <p>Fresh flavours. Crispy bites. Delicious moments.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <p>Shawarma</p>
+        <p>Broast Chicken</p>
+        <p>Burgers & More</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="current-year">2026</span> Crispy Corner. All rights reserved.</p>
+    </div>
+
+  </footer>
+
+</body>
+</html>
